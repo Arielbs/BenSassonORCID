@@ -466,13 +466,13 @@
     "type": "article",
     "doi": "https://doi.org/10.1021/am505174p",
     "url": "https://doi.org/10.1021/am505174p",
-    "cited_by_count": 73,
+    "cited_by_count": 74,
     "counts_by_year": {
       "2026": 6,
       "2025": 3,
       "2024": 5,
       "2023": 5,
-      "2022": 5,
+      "2022": 6,
       "2021": 5,
       "2020": 10,
       "2019": 9,
@@ -544,7 +544,7 @@
     "type": "article",
     "doi": "https://doi.org/10.1002/ijch.201400040",
     "url": "https://doi.org/10.1002/ijch.201400040",
-    "cited_by_count": 49,
+    "cited_by_count": 50,
     "counts_by_year": {
       "2026": 2,
       "2024": 2,
@@ -555,7 +555,7 @@
       "2019": 5,
       "2018": 12,
       "2017": 8,
-      "2016": 5,
+      "2016": 6,
       "2015": 3,
       "2014": 1
     },
@@ -589,74 +589,6 @@
         "institutions": [
           "Technion – Israel Institute of Technology"
         ]
-      },
-      {
-        "name": "Nir Tessler",
-        "orcid": "https://orcid.org/0000-0002-5354-3231",
-        "institutions": [
-          "Technion – Israel Institute of Technology"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "w2065184292",
-    "title": "Fast switching characteristics in vertical organic field effect transistors",
-    "year": 2013,
-    "date": "2013-08-12",
-    "venue": "Applied Physics Letters",
-    "type": "article",
-    "doi": "https://doi.org/10.1063/1.4818585",
-    "url": "https://doi.org/10.1063/1.4818585",
-    "cited_by_count": 33,
-    "counts_by_year": {
-      "2026": 2,
-      "2025": 2,
-      "2024": 2,
-      "2023": 2,
-      "2022": 1,
-      "2020": 4,
-      "2019": 6,
-      "2018": 3,
-      "2017": 4,
-      "2016": 3,
-      "2015": 2,
-      "2014": 2
-    },
-    "topic": "Organic Electronics and Photovoltaics",
-    "subfield": "Electrical and Electronic Engineering",
-    "field": "Engineering",
-    "authors": [
-      "Michael Greenman",
-      "Ariel J. Ben‐Sasson",
-      "Zhihua Chen",
-      "Antonio F. Facchetti",
-      "Nir Tessler"
-    ],
-    "authorships": [
-      {
-        "name": "Michael Greenman",
-        "orcid": null,
-        "institutions": [
-          "Technion – Israel Institute of Technology"
-        ]
-      },
-      {
-        "name": "Ariel J. Ben‐Sasson",
-        "orcid": "https://orcid.org/0000-0003-3395-6327",
-        "institutions": [
-          "Technion – Israel Institute of Technology"
-        ]
-      },
-      {
-        "name": "Zhihua Chen",
-        "orcid": "https://orcid.org/0009-0008-2812-6648",
-        "institutions": []
-      },
-      {
-        "name": "Antonio F. Facchetti",
-        "orcid": "https://orcid.org/0000-0002-8175-7958",
-        "institutions": []
       },
       {
         "name": "Nir Tessler",
@@ -739,6 +671,74 @@
     ]
   },
   {
+    "id": "w2065184292",
+    "title": "Fast switching characteristics in vertical organic field effect transistors",
+    "year": 2013,
+    "date": "2013-08-12",
+    "venue": "Applied Physics Letters",
+    "type": "article",
+    "doi": "https://doi.org/10.1063/1.4818585",
+    "url": "https://doi.org/10.1063/1.4818585",
+    "cited_by_count": 33,
+    "counts_by_year": {
+      "2026": 2,
+      "2025": 2,
+      "2024": 2,
+      "2023": 2,
+      "2022": 1,
+      "2020": 4,
+      "2019": 6,
+      "2018": 3,
+      "2017": 4,
+      "2016": 3,
+      "2015": 2,
+      "2014": 2
+    },
+    "topic": "Organic Electronics and Photovoltaics",
+    "subfield": "Electrical and Electronic Engineering",
+    "field": "Engineering",
+    "authors": [
+      "Michael Greenman",
+      "Ariel J. Ben‐Sasson",
+      "Zhihua Chen",
+      "Antonio F. Facchetti",
+      "Nir Tessler"
+    ],
+    "authorships": [
+      {
+        "name": "Michael Greenman",
+        "orcid": null,
+        "institutions": [
+          "Technion – Israel Institute of Technology"
+        ]
+      },
+      {
+        "name": "Ariel J. Ben‐Sasson",
+        "orcid": "https://orcid.org/0000-0003-3395-6327",
+        "institutions": [
+          "Technion – Israel Institute of Technology"
+        ]
+      },
+      {
+        "name": "Zhihua Chen",
+        "orcid": "https://orcid.org/0009-0008-2812-6648",
+        "institutions": []
+      },
+      {
+        "name": "Antonio F. Facchetti",
+        "orcid": "https://orcid.org/0000-0002-8175-7958",
+        "institutions": []
+      },
+      {
+        "name": "Nir Tessler",
+        "orcid": "https://orcid.org/0000-0002-5354-3231",
+        "institutions": [
+          "Technion – Israel Institute of Technology"
+        ]
+      }
+    ]
+  },
+  {
     "id": "w2313488304",
     "title": "Unraveling the Physics of Vertical Organic Field Effect Transistors through Nanoscale Engineering of a Self-Assembled Transparent Electrode",
     "year": 2012,
@@ -747,19 +747,19 @@
     "type": "article",
     "doi": "https://doi.org/10.1021/nl302163q",
     "url": "https://doi.org/10.1021/nl302163q",
-    "cited_by_count": 102,
+    "cited_by_count": 104,
     "counts_by_year": {
       "2026": 7,
       "2025": 6,
       "2024": 6,
       "2023": 6,
-      "2022": 7,
+      "2022": 8,
       "2021": 8,
       "2020": 12,
       "2019": 11,
       "2018": 7,
       "2017": 6,
-      "2016": 10,
+      "2016": 11,
       "2015": 5,
       "2014": 9,
       "2013": 2
@@ -857,19 +857,19 @@
     "type": "article",
     "doi": "https://doi.org/10.1063/1.3622291",
     "url": "https://doi.org/10.1063/1.3622291",
-    "cited_by_count": 83,
+    "cited_by_count": 85,
     "counts_by_year": {
       "2026": 5,
       "2025": 5,
       "2024": 4,
       "2023": 11,
-      "2022": 3,
+      "2022": 4,
       "2021": 4,
       "2020": 7,
       "2019": 5,
       "2018": 8,
       "2017": 11,
-      "2016": 3,
+      "2016": 4,
       "2015": 3,
       "2014": 4,
       "2013": 4,
@@ -953,13 +953,13 @@
     "type": "article",
     "doi": "https://doi.org/10.1063/1.3266855",
     "url": "https://doi.org/10.1063/1.3266855",
-    "cited_by_count": 101,
+    "cited_by_count": 102,
     "counts_by_year": {
       "2026": 3,
       "2025": 4,
       "2024": 2,
       "2023": 5,
-      "2022": 8,
+      "2022": 9,
       "2021": 4,
       "2020": 8,
       "2019": 5,
